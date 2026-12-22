@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**kishorkumar639618-create/kishorkumar639618-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Kishor Kumar! 👋
 
-Here are some ideas to get you started:
+### MCA Student | Aspiring Software Developer | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile! 🚀
+
+I'm currently pursuing my **Master of Computer Applications (MCA)** and exploring the world of technology and software development.
+
+I enjoy learning new technologies, solving problems, and building projects that help me improve my programming skills.
+
+### 👨‍💻 About Me
+
+- 🎓 Currently pursuing MCA.
+- 💻 Interested in Full Stack Development and Artificial Intelligence.
+- 🌱 Currently learning C++, Python, HTML, CSS and Data Structures.
+- 🚀 Working on improving my programming and problem-solving skills.
+- 🎯 Goal: Become a skilled software developer.
+- 🎵 Music lover and creative thinker.
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** C++, Python
+- **Web Development:** HTML, CSS
+- **Tools:** VS Code, Git, GitHub
+- **Currently Exploring:** JavaScript, SQL and AI Development
+
+### 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Programming Fundamentals
+- Frontend Development
+- Database Management
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+### 🤝 Connect With Me
+
+- GitHub: [Kishor Kumar](https://github.com/YOUR_USERNAME)
+
+---
+
+⭐ *"Learning every day, building step by step, and growing with technology."*
