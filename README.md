@@ -40,7 +40,7 @@ I enjoy learning new technologies, solving problems, and building projects that 
 
 ### 🤝 Connect With Me
 
-- GitHub: [Kishor Kumar](https://github.com/YOUR_USERNAME)
+- GitHub: [Kishor Kumar](https://github.com/https://github.com/kishorkumar639618-create)
 
 ---
 
