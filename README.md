@@ -1,47 +1,49 @@
-
 # Hi there, I'm Kishor Kumar! 👋
 
 ### MCA Student | Aspiring Software Developer | Tech Enthusiast
 
 Welcome to my GitHub profile! 🚀
 
-I'm currently pursuing my **Master of Computer Applications (MCA)** and exploring the world of technology and software development.
-
-I enjoy learning new technologies, solving problems, and building projects that help me improve my programming skills.
+I'm Kishor, an MCA student passionate about technology, programming, and software development. Coming from a non-technical graduation background, I'm continuously learning and improving my technical skills.
 
 ### 👨‍💻 About Me
 
 - 🎓 Currently pursuing MCA.
-- 💻 Interested in Full Stack Development and Artificial Intelligence.
-- 🌱 Currently learning C++, Python, HTML, CSS and Data Structures.
-- 🚀 Working on improving my programming and problem-solving skills.
+- 🌱 Learning Data Structures & Algorithms.
+- 💻 Exploring C++, Python, HTML, CSS and JavaScript.
+- 🤖 Interested in Artificial Intelligence and Full Stack Development.
 - 🎯 Goal: Become a skilled software developer.
-- 🎵 Music lover and creative thinker.
+- 📚 Believe in learning something new every day.
 
-### 🛠️ Technologies & Tools
+### 🛠️ Languages and Tools
 
-- **Languages:** C++, Python
-- **Web Development:** HTML, CSS
-- **Tools:** VS Code, Git, GitHub
-- **Currently Exploring:** JavaScript, SQL and AI Development
+- C++
+- Python
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- VS Code
 
-### 📚 Currently Learning
+### 📈 Current Focus
 
-- Data Structures & Algorithms
-- Programming Fundamentals
-- Frontend Development
-- Database Management
+- Improving problem-solving skills.
+- Practicing DSA.
+- Building beginner-friendly projects.
+- Learning web development.
+- Exploring AI and emerging technologies.
 
-### 📊 GitHub Statistics
+### 📫 Connect With Me
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=https://github.com/kishorkumar639618-create&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
-### 🤝 Connect With Me
-
-- GitHub: [https://github.com/kishorkumar639618-create](https://github.com/https://github.com/kishorkumar639618-create)
+- GitHub: [Kishor Kumar](https://github.com/YOUR_USERNAME)
 
 ---
 
-⭐ *"Learning every day, building step by step, and growing with technology."*
+### 💡 My Philosophy
+
+"Every expert was once a beginner. Keep learning, keep building, and never stop growing."
+
+⭐ Thanks for visiting my profile!
+
+
+
